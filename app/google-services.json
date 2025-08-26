@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "757937430219",
+    "project_id": "ala-app-acc57",
+    "storage_bucket": "ala-app-acc57.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:757937430219:android:359ba831df70e700e4c54e",
+        "android_client_info": {
+          "package_name": "com.example.alaapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDdUiLftPazmSR9QlTSVbNIPe3ttLLy5-M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" /> <!-- Permissions for Android 12L (API level 32) or lower -->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" /> <!-- Permissions for Android 13 (API level 33) or higher -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" /> <!-- Permissions for Android 14 (API level 34) or higher -->
+    <uses-permission android:name="android.permission.READ_MEDIA_VISUAL_USER_SELECTED" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ALAAPP"
+        tools:targetApi="31">
+        <activity
+            android:name=".superadmin.ViewInstitutionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".superadmin.ManageAdminsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".superadmin.ManageUsersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.SuperAdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddInstitutionDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.AttachmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.SearchAttachmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.HelpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.DeleteAccountActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.ChangePasswordActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.ProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.EditProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.NotificationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.ApplicationActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.ManageApplicationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.ManageUsersActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.AddAdminActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.PostAttachmentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".user.StudentDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".admin.CompanyDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RegisterActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+
+</manifest>

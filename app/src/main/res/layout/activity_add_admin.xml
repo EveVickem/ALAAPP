@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="20dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/white">
+
+  <EditText
+      android:id="@+id/etAdminName"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Enter Admin Name"
+      android:padding="10dp"
+      android:background="@android:drawable/editbox_background"
+      android:inputType="textPersonName"/>
+
+  <EditText
+      android:id="@+id/etAdminEmail"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Enter Admin Email"
+      android:padding="10dp"
+      android:background="@android:drawable/editbox_background"
+      android:inputType="textEmailAddress"/>
+
+  <EditText
+      android:id="@+id/etAdminPassword"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:hint="Enter Admin Password"
+      android:padding="10dp"
+      android:background="@android:drawable/editbox_background"
+      android:inputType="textPassword"/>
+
+  <Button
+      android:id="@+id/btnAddAdmin"
+      android:layout_width="match_parent"
+      android:layout_height="wrap_content"
+      android:text="Add Admin"
+      android:backgroundTint="@color/purple_500"
+      android:textColor="@android:color/white"
+      android:padding="12dp"
+      android:layout_marginTop="20dp"/>
+
+</LinearLayout>

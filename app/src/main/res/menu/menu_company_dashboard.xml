@@ -1,0 +1,17 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/action_post_attachment"
+        android:title="Post Attachment"
+        android:showAsAction="never" />
+    <item android:id="@+id/action_add_admin"
+        android:title="Add Admin"
+        android:showAsAction="never" />
+    <item android:id="@+id/action_manage_users"
+        android:title="Manage Users"
+        android:showAsAction="never" />
+    <item android:id="@+id/action_manage_applications"
+        android:title="Manage Applications"
+        android:showAsAction="never" />
+    <item android:id="@+id/action_logout"
+        android:title="Logout"
+        android:showAsAction="never" />
+</menu>

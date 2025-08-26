@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">ALA APP</string>
+    <string-array name="user_types">
+        <item>Student</item>
+        <item>Company Admin</item>
+    </string-array>
+
+    <string-array name="location_options">
+        <item>All Locations</item>
+        <item>New York</item>
+        <item>California</item>
+        <item>Washington</item>
+    </string-array>
+
+    <string-array name="industry_options">
+        <item>All Industries</item>
+        <item>Software Engineering</item>
+        <item>IT Support</item>
+        <item>Mobile Development</item>
+    </string-array>
+
+    <string-array name="company_options">
+        <item>All Companies</item>
+        <item>Google</item>
+        <item>Microsoft</item>
+        <item>Facebook</item>
+    </string-array>
+
+    <string-array name="deadline_options">
+        <item>Any Deadline</item>
+        <item>This Week</item>
+        <item>This Month</item>
+        <item>Next Month</item>
+    </string-array>
+
+    <string name="select_location">Select Location</string>
+    <string name="select_industry">Select Industry</string>
+    <string name="select_company">Select Company</string>
+    <string name="select_deadline">Select Deadline</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>
